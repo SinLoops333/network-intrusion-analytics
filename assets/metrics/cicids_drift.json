@@ -1,0 +1,121 @@
+{
+  "attack_rate_shift": {
+    "train_attack_rate": 0.19681428571428572,
+    "test_attack_rate": 0.1968,
+    "abs_delta": 1.4285714285716677e-05
+  },
+  "n_features_checked": 40,
+  "n_drift_flags": 0,
+  "top_psi_features": [
+    {
+      "feature": "Fwd Packets/s",
+      "psi": 0.0006444326463740604,
+      "ks_stat": 0.006357142857142839,
+      "ks_pvalue": 0.16102229078156505,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow Packets/s",
+      "psi": 0.0004907754423470118,
+      "ks_stat": 0.006299999999999972,
+      "ks_pvalue": 0.16842806513291142,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow IAT Std",
+      "psi": 0.00043477104462416133,
+      "ks_stat": 0.0042642857142857205,
+      "ks_pvalue": 0.6219665662976283,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow IAT Max",
+      "psi": 0.0004335753100935946,
+      "ks_stat": 0.006903571428571453,
+      "ks_pvalue": 0.10258564038152995,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow Duration",
+      "psi": 0.0004029819146975338,
+      "ks_stat": 0.006800000000000028,
+      "ks_pvalue": 0.11206049188410161,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "psi": 0.0003866869318015998,
+      "ks_stat": 0.006778571428571467,
+      "ks_pvalue": 0.11410832607661003,
+      "drift_flag": false
+    },
+    {
+      "feature": "Max Packet Length",
+      "psi": 0.0003852362904629105,
+      "ks_stat": 0.005564285714285744,
+      "ks_pvalue": 0.2893568094242186,
+      "drift_flag": false
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "psi": 0.0003514715763860263,
+      "ks_stat": 0.004424999999999901,
+      "ks_pvalue": 0.5746165830150621,
+      "drift_flag": false
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "psi": 0.00029809464968507526,
+      "ks_stat": 0.005514285714285749,
+      "ks_pvalue": 0.2994137504230583,
+      "drift_flag": false
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "psi": 0.0002943152096025865,
+      "ks_stat": 0.004892857142857088,
+      "ks_pvalue": 0.44436148908095285,
+      "drift_flag": false
+    },
+    {
+      "feature": "Subflow Fwd Bytes",
+      "psi": 0.0002837122429135386,
+      "ks_stat": 0.005532142857142874,
+      "ks_pvalue": 0.2957941223272872,
+      "drift_flag": false
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "psi": 0.0002837122429135386,
+      "ks_stat": 0.005532142857142874,
+      "ks_pvalue": 0.2957941223272872,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow IAT Min",
+      "psi": 0.0002732022217261257,
+      "ks_stat": 0.0045678571428572345,
+      "ks_pvalue": 0.5333846678502592,
+      "drift_flag": false
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "psi": 0.00027165399181899874,
+      "ks_stat": 0.003221428571428653,
+      "ks_pvalue": 0.90231498574066,
+      "drift_flag": false
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "psi": 0.0002712680420381403,
+      "ks_stat": 0.004810714285714335,
+      "ks_pvalue": 0.4661217669409029,
+      "drift_flag": false
+    }
+  ],
+  "interpretation": {
+    "psi_lt_0.1": "no significant shift",
+    "psi_0.1_to_0.2": "moderate shift \u2014 monitor",
+    "psi_gt_0.2": "major shift \u2014 consider retrain"
+  }
+}

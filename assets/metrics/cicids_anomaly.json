@@ -1,0 +1,9 @@
+{
+  "model": "isolation_forest",
+  "fit_on": "benign_only",
+  "n_fit": 112446,
+  "contamination": 0.19681428571428572,
+  "test_roc_auc": 0.7523516219199675,
+  "test_avg_precision": 0.4675107465701508,
+  "anomaly_rate_test": 0.25145
+}

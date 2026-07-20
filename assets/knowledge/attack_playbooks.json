@@ -1,0 +1,203 @@
+{
+  "playbooks": [
+    {
+      "id": "dos",
+      "aliases": [
+        "DoS",
+        "DoS Hulk",
+        "DoS GoldenEye",
+        "DoS slowloris",
+        "DoS Slowhttptest"
+      ],
+      "mitre": [
+        "T1498",
+        "T1499"
+      ],
+      "summary": "Denial-of-Service floods or slowloris-style exhaustion against availability.",
+      "signals": [
+        "high packet rate",
+        "skewed flow duration",
+        "repeated SYN/ACK patterns",
+        "elevated Flow Bytes/s"
+      ],
+      "response": [
+        "rate-limit source",
+        "enable SYN cookies / flood protections",
+        "block offending CIDR temporarily",
+        "validate upstream ISP scrubbing"
+      ]
+    },
+    {
+      "id": "ddos",
+      "aliases": [
+        "DDoS"
+      ],
+      "mitre": [
+        "T1498.001"
+      ],
+      "summary": "Distributed denial-of-service from many sources targeting service availability.",
+      "signals": [
+        "many sources",
+        "burst Flow Packets/s",
+        "short-lived high-volume flows"
+      ],
+      "response": [
+        "activate DDoS playbook",
+        "blackhole/scrubbing service",
+        "scale edge capacity",
+        "preserve PCAP evidence"
+      ]
+    },
+    {
+      "id": "portscan",
+      "aliases": [
+        "PortScan"
+      ],
+      "mitre": [
+        "T1046"
+      ],
+      "summary": "Network reconnaissance via port scanning to discover exposed services.",
+      "signals": [
+        "many short flows",
+        "low payload",
+        "high unique destination ports",
+        "failed handshakes"
+      ],
+      "response": [
+        "block scanner IPs",
+        "review exposure of scanned ports",
+        "correlate with later exploitation attempts"
+      ]
+    },
+    {
+      "id": "bruteforce",
+      "aliases": [
+        "BruteForce",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "mitre": [
+        "T1110"
+      ],
+      "summary": "Credential brute-force against remote services (SSH/FTP).",
+      "signals": [
+        "repeated auth attempts",
+        "consistent destination port 22/21",
+        "burst of small flows"
+      ],
+      "response": [
+        "enforce MFA / lockouts",
+        "fail2ban style controls",
+        "rotate compromised credentials",
+        "hunt for successful logins"
+      ]
+    },
+    {
+      "id": "webattack",
+      "aliases": [
+        "WebAttack",
+        "Web Attack \u2013 Brute Force",
+        "Web Attack \u2013 XSS",
+        "Web Attack \u2013 Sql Injection"
+      ],
+      "mitre": [
+        "T1190",
+        "T1059"
+      ],
+      "summary": "Attacks against web applications including SQLi, XSS, and web auth brute force.",
+      "signals": [
+        "HTTP-related flows",
+        "anomalous packet sizes",
+        "repeated requests to web ports"
+      ],
+      "response": [
+        "WAF rule update",
+        "patch vulnerable app",
+        "review web logs for exploitation success",
+        "invalidate sessions"
+      ]
+    },
+    {
+      "id": "bot",
+      "aliases": [
+        "Bot"
+      ],
+      "mitre": [
+        "T1071"
+      ],
+      "summary": "Botnet-like command-and-control or automated infected-host behavior.",
+      "signals": [
+        "periodic beacons",
+        "unusual destinations",
+        "persistent low-volume flows"
+      ],
+      "response": [
+        "isolate host",
+        "block C2 indicators",
+        "malware scan / reimage",
+        "credential reset"
+      ]
+    },
+    {
+      "id": "infiltration",
+      "aliases": [
+        "Infiltration"
+      ],
+      "mitre": [
+        "T1078",
+        "T1021"
+      ],
+      "summary": "Post-compromise infiltration and lateral movement style traffic.",
+      "signals": [
+        "rare destinations",
+        "irregular hours",
+        "mixed protocol behavior"
+      ],
+      "response": [
+        "contain affected segment",
+        "identity investigation",
+        "full packet capture",
+        "privilege review"
+      ]
+    },
+    {
+      "id": "heartbleed",
+      "aliases": [
+        "Heartbleed"
+      ],
+      "mitre": [
+        "T1190"
+      ],
+      "summary": "Exploitation attempt related to TLS Heartbleed-style memory disclosure.",
+      "signals": [
+        "TLS anomalies",
+        "oversized heartbeat-like payloads"
+      ],
+      "response": [
+        "patch OpenSSL",
+        "revoke/reissue certificates",
+        "force re-auth",
+        "scan for leaked secrets"
+      ]
+    },
+    {
+      "id": "benign",
+      "aliases": [
+        "BENIGN",
+        "Benign"
+      ],
+      "mitre": [],
+      "summary": "Normal business traffic; treat as baseline unless detector confidence is high.",
+      "signals": [
+        "stable packet sizes",
+        "expected destinations",
+        "low anomaly score"
+      ],
+      "response": [
+        "no action",
+        "keep monitoring",
+        "use as baseline for drift"
+      ]
+    }
+  ]
+}

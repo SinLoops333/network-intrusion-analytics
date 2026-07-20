@@ -1,0 +1,86 @@
+{
+  "model": "xgboost",
+  "n_samples": 2000,
+  "top_features": [
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 2.2228705883026123
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 1.0858533382415771
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "mean_abs_shap": 0.9387213587760925
+    },
+    {
+      "feature": "Average Packet Size",
+      "mean_abs_shap": 0.8610560297966003
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "mean_abs_shap": 0.5809398293495178
+    },
+    {
+      "feature": "Bwd Header Length",
+      "mean_abs_shap": 0.5149150490760803
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 0.4751271903514862
+    },
+    {
+      "feature": "Flow IAT Min",
+      "mean_abs_shap": 0.4642356336116791
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "mean_abs_shap": 0.4162440001964569
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "mean_abs_shap": 0.39844319224357605
+    },
+    {
+      "feature": "Fwd Header Length",
+      "mean_abs_shap": 0.3512594401836395
+    },
+    {
+      "feature": "Active Min",
+      "mean_abs_shap": 0.26719629764556885
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap": 0.2632952630519867
+    },
+    {
+      "feature": "Max Packet Length",
+      "mean_abs_shap": 0.2543496787548065
+    },
+    {
+      "feature": "PSH Flag Count",
+      "mean_abs_shap": 0.2518373727798462
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 0.24782468378543854
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "mean_abs_shap": 0.24273864924907684
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "mean_abs_shap": 0.21717634797096252
+    },
+    {
+      "feature": "Fwd Packets/s",
+      "mean_abs_shap": 0.21321183443069458
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 0.20975033938884735
+    }
+  ]
+}

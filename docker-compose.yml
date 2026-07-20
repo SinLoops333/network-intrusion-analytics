@@ -1,0 +1,26 @@
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./assets:/app/assets
+    environment:
+      - PYTHONPATH=/app
+    command: ["python", "-m", "src.pipeline", "--mode", "sample", "--max-rows", "50000"]
+
+  dashboard:
+    build: .
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./assets:/app/assets
+    environment:
+      - PYTHONPATH=/app
+      - DASH_HOST=0.0.0.0
+      - DASH_PORT=8050
+    command: ["python", "-m", "dashboard.app"]
+    depends_on:
+      - pipeline

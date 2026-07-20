@@ -1,0 +1,19 @@
+{
+  "prefix": "cicids",
+  "n_train": 140000,
+  "n_features": 69,
+  "attack_rate": 0.19681428571428572,
+  "label_counts": {
+    "BENIGN": 112446,
+    "DoS": 12497,
+    "PortScan": 7793,
+    "DDoS": 6369,
+    "BruteForce": 686,
+    "Bot": 96,
+    "Web Attack \ufffd Brute Force": 71,
+    "Web Attack \ufffd XSS": 38,
+    "Infiltration": 2,
+    "Web Attack \ufffd Sql Injection": 1,
+    "Heartbleed": 1
+  }
+}

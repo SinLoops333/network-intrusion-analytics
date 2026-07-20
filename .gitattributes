@@ -1,0 +1,5 @@
+# Keep linguist from mis-classifying generated assets as source
+reports/figures/** linguist-generated=true
+reports/screenshots/** linguist-generated=true
+assets/metrics/** linguist-generated=true
+data/processed/** linguist-generated=true

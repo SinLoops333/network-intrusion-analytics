@@ -1,0 +1,6 @@
+{
+  "n_reports": 12,
+  "path": "reports/incidents/cicids_incident_reports.json",
+  "method": "TF-IDF retrieval over cyber playbooks + structured narrative generation",
+  "example_narrative": "Automated SOC analyst review: flow scored with attack probability 1.000 (severity=CRITICAL). Ground-truth label context is 'DDoS' and multiclass prediction 'DDoS'. Unsupervised anomaly score=-0.021. Dominant telemetry drivers: Init_Win_bytes_forward (256), Init_Win_bytes_backward (-1), Bwd Packet Length Std (0), Average Packet Size (7.5), Bwd Packet Length Min (0). Retrieved control playbook 'ddos' (similarity=0.243): Distributed denial-of-service from many sources targeting service availability. Recommended response actions: activate DDoS playbook; blackhole/scrubbing service; scale edge capacity; preserve PCAP evidence. Mapped MITRE techniques: T1498.001."
+}

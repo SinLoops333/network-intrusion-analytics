@@ -1,0 +1,15 @@
+{
+  "prefix": "sample",
+  "n_train": 21000,
+  "n_features": 29,
+  "attack_rate": 0.2,
+  "label_counts": {
+    "BENIGN": 16800,
+    "DoS": 1077,
+    "DDoS": 844,
+    "PortScan": 809,
+    "BruteForce": 629,
+    "Bot": 434,
+    "WebAttack": 407
+  }
+}
